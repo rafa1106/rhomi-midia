@@ -171,5 +171,22 @@
  "p1211_engenharia_06": [
   "e02-etapa-5-fabricacao"
  ],
- "p1211_engenharia_07": []
+ "p1211_engenharia_07": [],
+ "p1215_atendente_01": [
+  "p15-pilar-organizacao-1800"
+ ],
+ "p1215_atendente_02": [
+  "p14-atendente-1-pronto"
+ ],
+ "p1215_atendente_03": [
+  "p14-atendente-2-chamando-nr004"
+ ],
+ "p1215_atendente_04": [],
+ "p1215_atendente_05": [
+  "p14-atendente-3-em-atendimento-nr004"
+ ],
+ "p1215_atendente_06": [
+  "p14-atendente-2-chamando-nr004"
+ ],
+ "p1215_atendente_07": []
 }
