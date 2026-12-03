@@ -188,5 +188,33 @@
  "p1215_atendente_06": [
   "p14-atendente-2-chamando-nr004"
  ],
- "p1215_atendente_07": []
+ "p1215_atendente_07": [],
+ "p1217_instalacao_01": [
+  "lp01b"
+ ],
+ "p1217_instalacao_02": [
+  "lp02b"
+ ],
+ "p1217_instalacao_03": [
+  "lp03b"
+ ],
+ "p1217_instalacao_04": [],
+ "p1217_instalacao_05": [],
+ "p1218_espera_01": [
+  "p15-pilar-experiencia-1800"
+ ],
+ "p1218_espera_02": [
+  "p04-senha-impressa-2560"
+ ],
+ "p1218_espera_03": [],
+ "p1218_espera_04": [
+  "p14-painel-tv-chamada-nr004"
+ ],
+ "p1218_espera_05": [
+  "p14-whatsapp-acompanhamento-cn023"
+ ],
+ "p1218_espera_06": [
+  "p15-pilar-inteligencia-1800"
+ ],
+ "p1218_espera_07": []
 }
