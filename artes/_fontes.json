@@ -216,5 +216,19 @@
  "p1218_espera_06": [
   "p15-pilar-inteligencia-1800"
  ],
- "p1218_espera_07": []
+ "p1218_espera_07": [],
+ "p1222_celular_01": [
+  "p07-chamada-2560"
+ ],
+ "p1222_celular_02": [
+  "if_attend_celular_1-chamando-claro"
+ ],
+ "p1222_celular_03": [
+  "if_attend_celular_2-chamando-escuro"
+ ],
+ "p1222_celular_04": [
+  "if_attend_celular_3-em-atendimento-escuro"
+ ],
+ "p1222_celular_05": [],
+ "p1222_celular_06": []
 }
