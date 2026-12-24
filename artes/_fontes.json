@@ -307,5 +307,24 @@
  "p0105_prioridades_06": [
   "p14-gestao-1-visao-geral"
  ],
- "p0105_prioridades_07": []
+ "p0105_prioridades_07": [],
+ "p0107_ambientes_01": [
+  "h09-segmento-orgao-publico-3x2-1500",
+  "h10-segmento-laboratorio-3x2-1500",
+  "h11-segmento-ensino-3x2-1500",
+  "h09-segmento-clinica-3x2-1500"
+ ],
+ "p0108_perguntas_01": [
+  "p07-chamada-antes-2560"
+ ],
+ "p0108_perguntas_02": [],
+ "p0108_perguntas_03": [
+  "p14-totem-escolha-do-servico"
+ ],
+ "p0108_perguntas_04": [],
+ "p0108_perguntas_05": [
+  "p06-comunicacao-foto-2560"
+ ],
+ "p0108_perguntas_06": [],
+ "p0108_perguntas_07": []
 }
